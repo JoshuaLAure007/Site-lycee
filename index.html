@@ -14,48 +14,46 @@
 <body>
 
     <!-- HEADER -->
-    <header>
-        <h1>Lycée Albert Einstein</h1>
-        <p>Bienvenue sur le site du lycée</p>
-    </header>
+
+   <header class="bandeau-lycee">
+  <div class="infos-lycee">
+    <h1>Lycée Albert Einstein</h1>
+    <p>Av. du Canal, 91700, Sainte-Geneviève-des-Bois</p>
+    <p>Téléphone : 01 69 46 11 11</p>
+  </div>
+    <a> <img src="images\lycee_albert_einstein.jpg" style="width: 400px; height: auto;"></a>
+   </header>
 
     <!-- CONTENU PRINCIPAL -->
-    <main>
+    
+        <nav class="navbar">
+  <ul class="menu">
+    <li class="deroulant">
+      <a href="#">LE LYCÉE</a>
+      <ul class="sous-menu">
+        <li><a href="#actualites">Actualités</a></li>
+        <li><a href="#presentation">Présentation générale</a></li>
+        <li><a href="#histoire">Histoire du lycée</a></li>
+        <li><a href="#organigramme">Organigramme</a></li>
+      </ul>
+    </li>
+    <li><a href="#formations">LES FORMATIONS</a></li>
+    <li><a href="#orientation">L'ORIENTATION</a></li>
+  </ul>
+</nav>
 
-        <section id="accueil">
-            <h2>Accueil</h2>
-
-            <p>
-                Av. du Canal, 91700,
-                Sainte-Geneviève-des-Bois
-            </p>
-
-            <p>
-                Téléphone :
-                01 69 46 11 11
-            </p>
-        </section>
-
-        <!-- NAVIGATION -->
-        <nav>
-            <h2>Découvrir le lycée</h2>
-
-            <span class="bouton">Orientation</span>
-        </nav>
-
-        <section id="orientation">
-            <h2>Orientation</h2>
-            <a href="https://psn.monlycee.net/">monlycee.net</a>
-            <a href="https://webparent.paiementdp.com/aliAuthentification.php?site=aes00362"><img src="images\Logo_Cantine.png"></a>
-            
-            <p>Découvrez les possibilités d'orientation.</p>
+        <section id="Liens utiles">
+            <h2>Liens utiles :</h2>
+            <a href="https://psn.monlycee.net/"><img src="images\monlycee.net_logo.png" style="width: 50px; height: auto;"></a>
+            <a href="https://webparent.paiementdp.com/aliAuthentification.php?site=aes00362"><img src="images\Logo_Cantine.png" style="width: 50px; height: auto;"></a>
+            <a href="https://www.instagram.com/mdl_albert.einstein/"><img src="images\Instagram_icon.png" style="width: 50px; height: auto;"></a>
         </section>
 
     </main>
 
     <!-- FOOTER -->
     <footer>
-        <p> Lycée Albert Einstein</p>
+        <p>© Lycée Albert Einstein</p>
         <p>Saint-Geneviève-des-Bois</p>
     </footer>
 
